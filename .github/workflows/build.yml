@@ -14,9 +14,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-          cache: maven
-          cache-dependency-path: |
-            **/pom.xml
 
       # Neu repo da co pom.xml o goc thi build luon.
       # Neu chi co file .zip thi tu giai nen roi build.
